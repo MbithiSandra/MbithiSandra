@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="[www.linkedin.com/in/sandra-mbithi-032291291]"><img src="https://img.shields.io/badge/LINKEDIN-8B0000?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="www.linkedin.com/in/sandra-mbithi-032291291"><img src="https://img.shields.io/badge/LINKEDIN-8B0000?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="[PORTFOLIO_URL]"><img src="https://img.shields.io/badge/PORTFOLIO-8B0000?style=for-the-badge" alt="Portfolio" /></a>
   <a href="mailto:mbithisandra83@gmail.com"><img src="https://img.shields.io/badge/EMAIL-8B0000?style=for-the-badge" alt="Email" /></a>
 </p>
