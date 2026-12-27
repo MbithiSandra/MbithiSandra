@@ -28,7 +28,7 @@
 - BBIT (Business Intelligence) finalist at **Strathmore University**, graduating June 2027.
 - I build data and AI tools that solve real problems for real businesses and people.
 - Final-year project: **Payment Paralysis**, a cash-flow intelligence system that forecasts late payments for Kenyan SMEs with SHAP explanations.
-- Currently building **MyLife OS**, an AI-assisted personal planner
+- Currently building **MyLife OS**, an AI-automation personal planner
 - Looking for: graduate and junior roles in data, BI, AI engineering and software development. 
 
 ### 🛠 stack
