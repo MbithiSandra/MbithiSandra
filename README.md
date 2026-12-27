@@ -3,7 +3,7 @@
      Replace every [PLACEHOLDER] before you publish. -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2b0505,100:b31217&height=160&section=header&text=Sandra%20Mbithi&fontColor=ffffff&fontSize=52&fontAlignY=42&desc=Business%20Intelligence%20%C2%B7%20Data%20%2B%20AI%20Engineering&descAlignY=72&descSize=18" alt="Sandra Mbithi banner" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2b0505,100:b31217&height=160&section=header&text=Sandra%20MinooMbithi&fontColor=ffffff&fontSize=52&fontAlignY=42&desc=Business%20Intelligence%20%C2%B7%20Data%20%2B%20AI%20Engineering&descAlignY=72&descSize=18" alt="Sandra Mbithi banner" />
 </p>
 
 <p align="center">
